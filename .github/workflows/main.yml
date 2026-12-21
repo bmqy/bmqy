@@ -10,12 +10,12 @@ jobs:
       runs-on: ${{ matrix.operating-system }}
       strategy:
         matrix:
-          # in this example, there is a newer version already installed, 3.7.7, so the older version will be downloaded
-          operating-system: ['ubuntu-latest']
+          # Python 3.9 prebuilt binaries are not available for Ubuntu 26.04 yet
+          operating-system: ['ubuntu-24.04']
       steps:
-        - uses: actions/checkout@v3 # Checking out the repo
+        - uses: actions/checkout@v4 # Checking out the repo
         - name: Run with setup-python 3.9
-          uses: actions/setup-python@v4
+          uses: actions/setup-python@v5
           with:
             python-version: '3.9'
             update-environment: false
