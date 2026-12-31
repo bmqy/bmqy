@@ -8,7 +8,7 @@
 
 <!--START_SECTION:bmqy-->
 
-### 北门清燕的博客(刷新时间:2026-12-31 21:57:41 | 通过Github Actions自动更新~~)
+### 北门清燕的博客(刷新时间:2027-01-01 07:12:29 | 通过Github Actions自动更新~~)
 
 [DBeaver WebDAV 备份插件](https://bmqy.net/2915.html)
 
